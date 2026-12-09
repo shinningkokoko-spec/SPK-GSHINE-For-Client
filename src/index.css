@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #0D0D0F;
+    --bg-glow: #181612;
+    --bg-surface: #161513;
+    --bg-input: #1E1C18;
+    --border-gold: #C59B27;
+    --border-gold-bright: #D4AF37;
+    --border-bronze: #5C4B22;
+    --accent-gold-light: #F3D57B;
+    --text-primary: #F5F2EB;
+    --text-muted: #B8B09E;
+  }
+
+  html,
+  body {
+    background-color: #0D0D0F;
+    background-image: radial-gradient(ellipse at top, #181612 0%, #0D0D0F 65%);
+    background-attachment: fixed;
+    color: #F5F2EB;
+    font-family: 'Noto Sans Myanmar', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form controls */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+.bg-obsidian-glow {
+  background-color: #0D0D0F;
+  background-image: radial-gradient(ellipse at top, #181612 0%, #0D0D0F 65%);
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', 'Noto Sans Myanmar', Georgia, serif;
+}
+
+.font-burmese {
+  font-family: 'Noto Sans Myanmar', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle luxury dark-gold scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5C4B22;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C59B27;
+}
